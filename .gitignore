@@ -1,0 +1,19 @@
+# Personal media and generated outputs stay local.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+*.7z
+outputs/
+assets/private/
+.env
+.env.*
+node_modules/
+
