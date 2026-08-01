@@ -22,4 +22,4 @@
 - `docs/quality-gates.md`：逐片段与整片验收流程
 - `docs/pitfalls-and-prevention.md`：高频踩坑及预防
 - `projects/season-2/minute-1-retrospective.md`：第二期第一段复盘
-
+- `projects/season-2/minute-2-retrospective.md`：第二期第二段与跨分钟衔接复盘
