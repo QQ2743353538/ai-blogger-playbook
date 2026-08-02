@@ -26,3 +26,4 @@
 - `projects/season-2/minute-5-retrospective.md`：第二期第五段知识库工作台、逐帧唯一性与第六段衔接复盘
 - `projects/season-2/minute-6-retrospective.md`：第二期第六段飞书/CLI、Obsidian、NAS 与左先右后规则复盘
 - `projects/season-2/minute-7-retrospective.md`：第二期结尾段个人知识库调用、立即备份、未来易用与片尾复盘
+- `projects/season-2/full-production-retrospective.md`：第一、二期审美演进、完整制作流程和下一期启动规则
